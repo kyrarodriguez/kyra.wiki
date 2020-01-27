@@ -8,7 +8,7 @@ The traffic and distance have always been one of the many hindrances that preven
 ### Ambiance
 A well-maintained venue makes for a relaxing and suitable ambiance for any type of party. 
 
-## Venue Layout
+###  Venue Layout
 An ideal layout for a pool party for kids must be spacious. 
 
 ## Create a Guest List
