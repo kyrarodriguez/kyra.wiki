@@ -30,7 +30,7 @@ The contemporary interior fit-out design closely compares with industrial when i
 Minimalist or architectural interior fit-out design promotes clean and tidy spaces. The color white remains the best option which symbolizes cleanliness.
 
 
-## Urban Modern
+### Urban Modern
 
 Casual yet homey with softer styles and brighter hues, the Urban Modern fit-out design perfectly suits travel agencies, condominiums, and food businesses.
  
